@@ -1,0 +1,146 @@
+{
+    "employes": [
+        {
+            "id_employe": 1,
+            "nom": "Yengui",
+            "prenom": "Bilel",
+            "email": "bilel.yengui@entreprise.tn",
+            "telephone": "+216 20 123 456",
+            "date_naissance": "15/06/2005",
+            "poste": "AI engineer",
+            "departement": "Data",
+            "date_embauche": "15/12/2025",
+            "salaire": 2500.0,
+            "statut": "actif",
+            "solde_conges": 17
+        },
+        {
+            "id_employe": 2,
+            "nom": "Naifar",
+            "prenom": "Hedi",
+            "email": "hedi.naifar@entreprise.tn",
+            "telephone": "+216 22 334 455",
+            "date_naissance": "20/03/2004",
+            "poste": "Analyste Data",
+            "departement": "Data",
+            "date_embauche": "01/03/2025",
+            "salaire": 2200.0,
+            "statut": "actif",
+            "solde_conges": 18
+        },
+        {
+            "id_employe": 3,
+            "nom": "Karoui",
+            "prenom": "Salma",
+            "email": "salma.karoui@entreprise.tn",
+            "telephone": "+216 50 987 654",
+            "date_naissance": "08/11/1999",
+            "poste": "Responsable RH",
+            "departement": "RH",
+            "date_embauche": "10/01/2023",
+            "salaire": 2700.0,
+            "statut": "actif",
+            "solde_conges": 20
+        }
+    ],
+    "conges": [
+        {
+            "id_conge": 1,
+            "id_employe": 1,
+            "date_debut": "10/12/2026",
+            "date_fin": "12/12/2026",
+            "type_conge": "annuel",
+            "statut": "validé"
+        },
+        {
+            "id_conge": 2,
+            "id_employe": 2,
+            "date_debut": "11/12/2026",
+            "date_fin": "12/12/2026",
+            "type_conge": "annuel",
+            "statut": "validé"
+        },
+        {
+            "id_conge": 3,
+            "id_employe": 3,
+            "date_debut": "21/12/2026",
+            "date_fin": "23/12/2026",
+            "type_conge": "maladie",
+            "statut": "en attente"
+        }
+    ],
+    "evaluations": [
+        {
+            "id_evaluation": 1,
+            "id_employe": 1,
+            "date_evaluation": "01/12/2026",
+            "notes": {
+                "performance": 18.0,
+                "assiduite": 19.0
+            },
+            "commentaire": "Très bon niveau technique et rigueur."
+        },
+        {
+            "id_evaluation": 2,
+            "id_employe": 2,
+            "date_evaluation": "02/12/2026",
+            "notes": {
+                "performance": 16.0,
+                "assiduite": 17.0
+            },
+            "commentaire": "Bon esprit d'équipe et progrès constants."
+        }
+    ],
+    "formations": [
+        {
+            "id_formation": 1,
+            "nom": "Pipelines de données & Power BI",
+            "date_formation": "15/10/2026",
+            "duree_heures": 16.0,
+            "formateur": "M. Trabelsi",
+            "inscrits": {
+                "1": "Complétée",
+                "2": "En attente de validation"
+            }
+        },
+        {
+            "id_formation": 2,
+            "nom": "Droit du travail et paie",
+            "date_formation": "05/05/2024",
+            "duree_heures": 10.0,
+            "formateur": "Mme Gharbi",
+            "inscrits": {
+                "3": "Complétée"
+            }
+        }
+    ],
+    "messages": [
+        {
+            "id_message": 1,
+            "expediteur": "Direction RH",
+            "type_dest": "departement",
+            "valeur_dest": "Data",
+            "texte": "Réunion de suivi des projets data vendredi à 10h.",
+            "date_envoi": "09/12/2026 14:30",
+            "lu": false
+        },
+        {
+            "id_message": 2,
+            "expediteur": "Salma Karoui",
+            "type_dest": "employe",
+            "valeur_dest": "1",
+            "texte": "Votre évaluation annuelle approche le 15/12/2026.",
+            "date_envoi": "10/12/2026 09:15",
+            "lu": true
+        },
+        {
+            "id_message": 3,
+            "expediteur": "Rh",
+            "type_dest": "employe",
+            "valeur_dest": "1",
+            "texte": "Hello",
+            "date_envoi": "10/12/2026 18:14",
+            "lu": false
+        }
+    ]
+}
